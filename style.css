@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Georgia', serif;
+}
+
+body {
+  background: linear-gradient(#ffe6f0, #ffc0cb);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* LIBRO */
+.libro {
+  width: 90%;
+  max-width: 360px;
+  height: 80vh;
+  background: #fffafc;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  overflow: hidden;
+  position: relative;
+}
+
+/* PAGINAS */
+.pagina {
+  position: absolute;
+  inset: 0;
+  padding: 20px;
+  text-align: center;
+  display: none;
+
+  /* 👇 SCROLL */
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.pagina.activa {
+  display: block;
+}
+
+/* IMAGEN */
+.pagina img {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+/* TEXTO */
+.pagina p {
+  font-size: 18px;
+  color: #600;
+  line-height: 1.6;
+}
+
+/* TITULOS */
+h1, h2 {
+  color: #c2185b;
+  margin-top: 30%;
+}
+
+/* BOTONES */
+button {
+  margin-top: 20px;
+  padding: 10px 25px;
+  border-radius: 20px;
+  border: none;
+  background: #ff5fa2;
+  color: white;
+  font-size: 16px;
+}
+
+/* CONTROLES */
+.controles {
+  position: absolute;
+  bottom: 20px;
+  display: flex;
+  gap: 20px;
+}
